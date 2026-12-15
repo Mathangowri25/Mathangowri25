@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">AI and Data Science profile banner</title>
+<desc id="desc">A dark blue technology banner with animated network nodes and an AI and Data Science heading.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#07152f"/>
+    <stop offset="1" stop-color="#142c55"/>
+  </linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#38bdf8" stop-opacity=".15"/>
+    <stop offset="1" stop-color="#a78bfa" stop-opacity=".8"/>
+  </linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+<g opacity=".16" stroke="#7dd3fc" stroke-width="1">
+  <path d="M0 64H1200M0 128H1200M0 192H1200M0 256H1200"/>
+  <path d="M100 0V320M200 0V320M300 0V320M400 0V320M500 0V320M600 0V320M700 0V320M800 0V320M900 0V320M1000 0V320M1100 0V320"/>
+</g>
+<g fill="none" stroke="url(#line)" stroke-width="2">
+  <path d="M760 55L900 110L1050 55L1140 145L1000 235L850 205L760 55"/>
+  <path d="M900 110L850 205M1050 55L1000 235M1140 145L1050 55"/>
+</g>
+<g fill="#38bdf8" filter="url(#glow)">
+  <circle cx="760" cy="55" r="5"><animate attributeName="r" values="4;8;4" dur="2.6s" repeatCount="indefinite"/></circle>
+  <circle cx="900" cy="110" r="6"><animate attributeName="opacity" values=".45;1;.45" dur="2s" repeatCount="indefinite"/></circle>
+  <circle cx="1050" cy="55" r="5"><animate attributeName="r" values="4;8;4" dur="3s" repeatCount="indefinite"/></circle>
+  <circle cx="1140" cy="145" r="6"><animate attributeName="opacity" values=".4;1;.4" dur="2.4s" repeatCount="indefinite"/></circle>
+  <circle cx="1000" cy="235" r="5"><animate attributeName="r" values="4;8;4" dur="2.8s" repeatCount="indefinite"/></circle>
+  <circle cx="850" cy="205" r="5"><animate attributeName="opacity" values=".4;1;.4" dur="2.2s" repeatCount="indefinite"/></circle>
+</g>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#f8fafc">
+  <text x="72" y="112" font-size="22" letter-spacing="5" fill="#7dd3fc">HELLO, WORLD! I'M</text>
+  <text x="68" y="174" font-size="48" font-weight="700">AI &amp; DATA SCIENCE</text>
+  <text x="72" y="218" font-size="22" fill="#cbd5e1">Building with data • Machine Learning • Generative AI</text>
+  <text x="72" y="270" font-size="15" letter-spacing="2" fill="#93c5fd">LEARN  /  BUILD  /  INNOVATE</text>
+</g>
+<circle cx="1090" cy="270" r="3" fill="#a78bfa"><animate attributeName="cy" values="270;250;270" dur="4s" repeatCount="indefinite"/></circle>
+</svg>

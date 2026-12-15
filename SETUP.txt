@@ -1,0 +1,12 @@
+GitHub Profile Starter
+
+1. Create a PUBLIC repository whose name exactly matches your GitHub username.
+2. Upload README.md, assets/profile-banner.svg, and .github/workflows/snake.yml.
+3. Replace Mathangowri25, YOUR_LINKEDIN_URL, and YOUR_EMAIL in README.md.
+4. Replace Mathangowri25 in .github/workflows/snake.yml.
+5. In the repository, open Settings > Actions > General and allow the workflow to create and approve pull requests if required by your repository policy; ensure the workflow has read/write repository contents permission.
+6. Run the 'Generate contribution snake' workflow once from the Actions tab. It publishes SVGs to the output branch.
+7. To display the snake, add this inside the GitHub Activity section of README.md:
+   <img src="https://raw.githubusercontent.com/Mathangowri25/Mathangowri25/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
+
+Accuracy note: skills and project descriptions are based on details previously provided. Remove or edit anything you no longer want to show. Add repository links when projects are public.
